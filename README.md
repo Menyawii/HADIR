@@ -4,7 +4,7 @@ An automated attendance system that replaces paper registers and ID cards with t
 
 Graduation project, Faculty of Computers and Data Science, Alexandria University, 2024/2025. Eight-person team, supervised by Dr. Doaa B. Ebaid.
 
-**My part was the machine learning.** I built the recognition side: face detection and encoding, the comparison and threshold logic, the liveness check, the attendance session and Wi-Fi verification logic, the accuracy evaluation, and the command-line demo that ties them together. The web front end and back end were written by other members of the team and are not in this repository, because I did not write them.
+**My part was the machine learning.** This repository holds the recognition side: face detection and encoding, the comparison and threshold logic, the liveness check, the attendance session and Wi-Fi verification logic, the accuracy evaluation, and the command-line demo that ties them together. The web interface was built separately by the team and is not part of this repository.
 
 ## How it works
 
