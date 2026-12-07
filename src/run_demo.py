@@ -18,7 +18,7 @@ os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'
 
 def main():
     try:
-        from HD.demo.main import DemoApplication
+        from demo.main import DemoApplication
         asyncio.run(DemoApplication.run())
     except KeyboardInterrupt:
         print("\nDemo terminated by user")
