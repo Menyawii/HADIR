@@ -1,0 +1,92 @@
+/* Mobile-first responsive design */
+@media (max-width: 576px) {
+    .container-fluid {
+        padding: 5px;
+    }
+    
+    .card {
+        margin: 5px 0;
+        border-radius: 10px;
+    }
+    
+    .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+    
+    .video-container {
+        max-width: 100%;
+    }
+    
+    #video, canvas {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Tablet styles */
+@media (min-width: 577px) and (max-width: 768px) {
+    .video-container {
+        max-width: 350px;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 769px) {
+    .video-container {
+        max-width: 400px;
+    }
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Success animations */
+.success-animation {
+    animation: bounce 0.5s ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 20%, 60%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    80% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Camera frame styling */
+.camera-frame {
+    position: relative;
+    border: 3px solid #007bff;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.camera-frame::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 10px;
+    pointer-events: none;
+    z-index: 1;
+}
