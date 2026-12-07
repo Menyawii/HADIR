@@ -36,7 +36,7 @@ Python, OpenCV, DeepFace with FaceNet, TensorFlow, Flask with SQLAlchemy on SQLi
 ## Repo layout
 
 ```
-HD/                    desktop application and the shared recognition core
+src/                   desktop application and the shared recognition core
   core/models/         face recognition, image processing, liveness detection
   core/session/        attendance sessions, Wi-Fi verification
   core/evaluation/     accuracy evaluator
@@ -54,8 +54,8 @@ webapp/                Flask web application
 Desktop demo:
 
 ```
-pip install -r HD/requirements.txt
-python HD/run_demo.py
+pip install -r src/requirements.txt
+python src/run_demo.py
 ```
 
 Web app (a Windows helper is included as `webapp/Create start_app.bat`):
@@ -67,8 +67,8 @@ python webapp/app.py
 
 ## Two things to know before running it
 
-- The liveness module loads the third-party Silent-Face-Anti-Spoofing models from a path set inside `HD/core/models/liveness_detection.py`. That library is not vendored in this repo, so download it and point the path at it before using liveness.
-- The Flask app in `webapp/` is the web shell around the same core; the desktop demo in `HD/` is the complete, runnable path.
+- The liveness module loads the third-party Silent-Face-Anti-Spoofing models from a path set inside `src/core/models/liveness_detection.py`. That library is not vendored in this repo, so download it and point the path at it before using liveness.
+- The Flask app in `webapp/` is the web shell around the same core; the desktop demo in `src/` is the complete, runnable path.
 
 ## Team
 
