@@ -40,13 +40,13 @@ src/
   demo/                command-line demo: menu, camera, registration, verification
   demo/handlers/       one handler per flow
   demo/ui/             terminal output and network display
-  evaluation_results/  report.md, results.json and the threshold chart
+  evaluation_results/  report.md and results.json (the threshold study)
   run_demo.py          entry point for the demo
   test_system.py       quick self-check of the models and camera
   requirements.txt
 ```
 
-The two project reports are available on request.
+The full graduation report is [Project documentation.pdf](Project%20documentation.pdf) (Project II, June 2025): design, evaluation and results.
 
 ## Setup
 
