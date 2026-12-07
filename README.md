@@ -47,8 +47,6 @@ HD/                    desktop application and the shared recognition core
 webapp/                Flask web application
   app.py               routes, authentication, attendance views
   core/                the same recognition core, used by the web app
-HADIR GRADUATION PROJECT I FINAL.pdf   Project I report
-HADIR_II.pdf                           Project II report
 ```
 
 ## Running it
@@ -77,6 +75,10 @@ python webapp/app.py
 Ziad Tarek Mohamed, Ahmed Ali Ahmed, Yousef Medhat Kamel, Khaled Mahmoud El-Shabrawy, Ahmed Nayer Mahmoud, Omar Mohamed Amer, Youssef Mohei El-Din, Mohab Emad Morris.
 
 Supervised by Dr. Doaa B. Ebaid, Data Science Department, Faculty of Computers and Data Science.
+
+## Contact
+
+For work, email me at **ymenyawi@gmail.com**.
 
 ## Note
 
