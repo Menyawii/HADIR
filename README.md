@@ -46,7 +46,7 @@ src/
   requirements.txt
 ```
 
-The two project reports are the PDFs in this repository.
+The two project reports are available on request.
 
 ## Setup
 
